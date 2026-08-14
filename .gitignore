@@ -1,0 +1,13 @@
+# Ignore OS-specific system junk
+.DS_Store
+Thumbs.db
+
+# Ignore environment variables and cloud credentials
+.env
+*.pem
+*.key
+secrets.json
+
+# Ignore local editor configuration folders
+.vscode/
+.idea/
